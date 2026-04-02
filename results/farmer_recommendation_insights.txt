@@ -1,0 +1,24 @@
+Farmer Recommendation Insights
+==============================
+
+Top 5 crops by average yield:
+- Coconut : 8652.000
+- Sugarcane: 51.727
+- Banana: 26.851
+- Tapioca: 16.667
+- Potato: 13.332
+
+Top 5 states by average yield:
+- Goa: 354.780
+- Puducherry: 346.513
+- Kerala: 276.611
+- West Bengal: 266.898
+- Tamil Nadu: 226.050
+
+Average yield by season:
+- Whole Year : 412.995
+- Winter     : 5.287
+- Autumn     : 3.917
+- Summer     : 2.997
+- Kharif     : 2.482
+- Rabi       : 1.989
