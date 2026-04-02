@@ -3,6 +3,10 @@
 ### Machine Learning-Based Agricultural Yield Forecasting for India
 
 <p align="center">
+  <img src="https://raw.githubusercontent.com/arshc0der/Crop-Yield-Prediction-Agri-Ai/refs/heads/main/results/preview/preview.png" width="85%" alt="Actual vs Predicted Crop Yield"/>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/status-Completed-brightgreen.svg" />
   <img src="https://img.shields.io/badge/Python-3.10%2B-blue?logo=python&logoColor=white" />
   <img src="https://img.shields.io/badge/ML-Regression-orange" />
